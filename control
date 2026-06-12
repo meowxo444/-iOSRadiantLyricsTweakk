@@ -1,0 +1,15 @@
+Package: com.you.youlyplus-tidal
+Name: YouLy+ for TIDAL (Syllable Sync)
+Version: 10.1
+Architecture: iphoneos-arm
+Description: Word-by-word synced lyrics for TIDAL iOS.
+ Supply lyric content for tracks the TIDAL catalog lacks,
+ rendered in the stock lyrics screen with per-syllable
+ word-by-word highlighting — faithful to the native layout.
+ .
+ Supports KPoe/LyricsPlus, Radiant Lyrics, and LRCLIB sources
+ with full syllabus[] extraction for word-by-word sync.
+Maintainer: YouLy+ contributors
+Author: YouLy+ contributors
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
